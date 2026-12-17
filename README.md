@@ -4,7 +4,7 @@
 
 This repository accompanies our research exploring how convolutional neural networks (CNNs) trained on different visual experiences compare with human behavioral data on the Other-Race Effect — a perceptual bias where recognition accuracy differs across faces of different races.
 
-Our analyses combine model lesioning, activations, and behavioral correlates to better understand representational similarities and gaps between machines and human perception. :contentReference[oaicite:2]{index=2}
+Our analyses combine model lesioning, activations, and behavioral correlates to better understand representational similarities and gaps between machines and human perception.
 
 ---
 
@@ -34,3 +34,10 @@ Install via:
 
 ```bash
 pip install -r requirements.txt
+```
+
+## Contact
+
+For questions, please contact:
+Elaheh Akbari (elahakbri@gmail.com)
+
