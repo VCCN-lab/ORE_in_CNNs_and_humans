@@ -1,0 +1,35 @@
+# For save directories only enter the parent directory for all projects checkpoints. 
+# project.name will be joined to both checkpoints and runs as the basename directory.
+
+
+project:
+    name:             'face_dual_half_whitasia_CASIA_facecar_horizontal_flip'
+    description:      'Training VGG on VGGFace using white and asian dataset_half the images per identity, using horizontal flip data augmentation that should increase accuracy'
+    model:            'VGG16'
+data_directories:
+    task1:            '/raid/shared/datasets/vision/data_face_white/dataset_white_CASIA_facecar_na'
+    task2:            '/raid/shared/datasets/vision/data_face_asian/data_AFD_matched'
+save_directories:
+    checkpoints_dir:  '/data/elaheh_akbari/OREtrainedNetworks/face_dual_half_whitasia_CASIA_facecar_horizontal_flip/checkpoints/vgg/'
+    log_dir:          '/data/elaheh_akbari/OREtrainedNetworks/face_dual_half_whitasia_CASIA_facecar_horizontal_flip/runs/vgg/'
+saving:
+    keep:             [10]
+    function:         'step'
+    params:           {'step': 1, 'offset': 0}
+    max_count:        100
+hyperparameters: 
+    batch_size:       128
+    optimizer:        'sgd'
+    momentum:         0.9
+    learning_rate:    0.001
+    use_scheduler:    True
+    scheduler:        'ReduceLROnPlateau'
+    scheduler_params: {'patience': 5, 'verbose': True}
+    weight_decay:     0.0001
+    split:            False
+max_train_samples:
+    task1:            47
+    task2:            47
+max_valid_samples:
+    task1:            5
+    task2:            5

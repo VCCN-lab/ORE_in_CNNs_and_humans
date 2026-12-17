@@ -1,0 +1,17 @@
+# model checkpoints
+*checkpoint*/
+*.pth
+*.pth.tar
+*.pt
+*.ckpt
+
+# activations
+*activation*/
+*.npy
+*.npz
+*.h5
+*.hdf5
+
+# system
+.DS_Store
+__pycache__/

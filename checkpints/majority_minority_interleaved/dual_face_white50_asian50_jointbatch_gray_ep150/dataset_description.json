@@ -1,0 +1,13 @@
+{
+  "Name": "dual_face_white50_asian50_jointbatch_gray_ep150",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "deepfunc",
+      "Version": "0.0.0",
+      "CodeURL": "https://github.com/vccn-lab/deepfunc"
+    }
+  ],
+  "DateCreated": "2026-07-06T19:06:46.483546+00:00"
+}

@@ -1,0 +1,16 @@
+{"meta/shuffle": false}
+{"meta/batch_size": 128}
+{"meta/max_batches": 700}
+{"meta/restore_epoch": -1}
+{"meta/drop_percents": [0.0, 1.0]}
+{"validated_losses_SORTEDBY_dataset_white_CASIA_facecar_na/dataset_white_CASIA_facecar_na/12": [1.1763154414983896, 3.3935029396644008]}
+{"validated_accuracies_SORTEDBY_dataset_white_CASIA_facecar_na/dataset_white_CASIA_facecar_na/12": [0.7741233373639661, 0.45417170495767833]}
+{"meta/drop_percents": [0.0, 1.0]}
+{"validated_losses_SORTEDBY_dataset_white_CASIA_facecar_na/data_AFD_matched/12": [2.0373373911930965, 3.871858919583834]}
+{"validated_accuracies_SORTEDBY_dataset_white_CASIA_facecar_na/data_AFD_matched/12": [0.6833131801692865, 0.4207980652962515]}
+{"meta/drop_percents": [0.0, 1.0]}
+{"validated_losses_SORTEDBY_data_AFD_matched/data_AFD_matched/12": [2.0373373911930965, 3.871858919583834]}
+{"validated_accuracies_SORTEDBY_data_AFD_matched/data_AFD_matched/12": [0.6833131801692865, 0.4207980652962515]}
+{"meta/drop_percents": [0.0, 1.0]}
+{"validated_losses_SORTEDBY_data_AFD_matched/dataset_white_CASIA_facecar_na/12": [1.2045671930679909, 3.4327914898212137]}
+{"validated_accuracies_SORTEDBY_data_AFD_matched/dataset_white_CASIA_facecar_na/12": [0.7706166868198308, 0.4494558645707376]}
