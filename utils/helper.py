@@ -108,7 +108,7 @@ def get_prob_behavior_cnn_a(indTriplets, prob_correct, all_act):
 
 
 
-def get_pred_task_dual_net(network_name, lesion_name, version_name, task_sort_name, task_nonsort_name, layer):
+def get_pred_task_dual_net(network_name, lesion_name, version_name, task_sort_name, task_nonsort_name, layer, percMax):
     
     filename = './lesioning/' + network_name + '/' + lesion_name + '/drop_percents_records/VERSION' + version_name + '/EVALUATION_TASK_' + task_sort_name  + '/predictions/PARAM_GROUP/predictions.jsonl'   
 
@@ -140,7 +140,8 @@ def get_pred_task_dual_net(network_name, lesion_name, version_name, task_sort_na
     task_0_true[0,:] = y_true
     task_0_pred[0,:] = y_pred
 
-    perc = '1.00'
+    perc = percMax # '0.20'
+    # perc = '1.00'
 
     key = 'INDEX_' + layer + '/SORTEDBY_' + task_sort_name + '/PERCENT_' + perc + '/y_true'
     if key in pred_data:
@@ -200,8 +201,8 @@ def get_pred_task_dual_net(network_name, lesion_name, version_name, task_sort_na
     task_1_true[0,:] = y_true
     task_1_pred[0,:] = y_pred
 
-    # perc = '0.20'
-    perc = '1.00'
+    perc = percMax # '0.20'
+    # perc = '1.00'
 
     key = 'INDEX_' + layer + '/SORTEDBY_' + task_nonsort_name + '/PERCENT_' + perc + '/y_true'
     if key in pred_data:
@@ -232,6 +233,7 @@ def get_pred_task_dual_net(network_name, lesion_name, version_name, task_sort_na
     task_1_pred[2,:] = y_pred
     
     return task_0_true, task_0_pred, task_1_true, task_1_pred
+
 
 
 def get_bootstrap_prop_acc(task_true, task_pred):
